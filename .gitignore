@@ -1,0 +1,48 @@
+# ── Virtual environment ──
+.venv/
+venv/
+env/
+
+# ── Python cache ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ── Environment / secrets ──
+.env
+.env.*
+!.env.example
+
+# ── Saved ML models ──
+# Included in repo (all under 25MB each) for deployment
+# If models grow too large, use Git LFS instead
+
+# ── Runtime data (consent, feedback, sessions) ──
+data/
+
+# ── Logs & temp ──
+*.log
+et_cars_training_log.txt
+et_peek_output.txt
+mmasd_explore_output.txt
+mmasd_peek_output.txt
+pose_training_log.txt
+test_backend.log
+output.json
+
+# ── OS files ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Dist / build ──
+# dist/ is committed for Render deployment (React build)
+build/
+*.egg-info/
